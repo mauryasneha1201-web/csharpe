@@ -1,24 +1,20 @@
-<?php
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
 
-$x = 10;
-echo $x . "<br>"; 
- 
-$x = 20;
-$x += 30;
-echo $x . "<br>"; 
- 
-$x = 50;
-$x -= 20;
-echo $x . "<br>"; 
- 
-$x = 5;
-$x *= 25;
-echo $x . "<br>"; 
- 
-$x = 50;
-$x /= 10;
-echo $x . "<br>"; 
- 
-$x = 100;
-$x %= 15;
-echo $x . "<br>"; 
+namespace SDI
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+    }
+}
